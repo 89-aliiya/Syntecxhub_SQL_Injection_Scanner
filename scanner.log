@@ -1,0 +1,22 @@
+2026-12-10 10:11:33,871 INFO Baseline status=200 length=4626
+2026-12-10 10:11:33,873 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ id="1'"
+2026-12-10 10:11:33,888 WARNING ERROR-BASED hit: param=id payload="'"
+2026-12-10 10:11:34,373 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ id='1"'
+2026-12-10 10:11:34,874 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ id="1')"
+2026-12-10 10:11:34,897 WARNING ERROR-BASED hit: param=id payload="')"
+2026-12-10 10:11:35,374 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ id="1'--"
+2026-12-10 10:11:35,405 WARNING ERROR-BASED hit: param=id payload="'--"
+2026-12-10 10:11:35,875 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ id="1' OR '1'='1"
+2026-12-10 10:11:36,375 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ id="1' AND '1'='1"
+2026-12-10 10:11:36,876 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ id="1' AND 1=1-- -"
+2026-12-10 10:11:37,376 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ Submit="Submit'"
+2026-12-10 10:11:37,876 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ Submit='Submit"'
+2026-12-10 10:11:38,377 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ id="1' AND '1'='2"
+2026-12-10 10:11:38,878 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ id="1' AND 1=2-- -"
+2026-12-10 10:11:39,378 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ Submit="Submit')"
+2026-12-10 10:11:39,878 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ Submit="Submit'--"
+2026-12-10 10:11:40,379 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ Submit="Submit' OR '1'='1"
+2026-12-10 10:11:40,879 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ Submit="Submit' AND '1'='1"
+2026-12-10 10:11:41,381 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ Submit="Submit' AND 1=1-- -"
+2026-12-10 10:11:41,881 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ Submit="Submit' AND '1'='2"
+2026-12-10 10:11:42,382 INFO REQUEST http://localhost/dvwa/vulnerabilities/sqli/ Submit="Submit' AND 1=2-- -"

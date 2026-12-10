@@ -1,0 +1,28 @@
+{
+  "target": "http://localhost/dvwa/vulnerabilities/sqli/?id=1&Submit=Submit",
+  "scanned_at": "2026-12-10 10:11:42",
+  "total_findings": 3,
+  "findings": [
+    {
+      "type": "error-based",
+      "param": "id",
+      "payload": "'",
+      "status": 200,
+      "evidence": "mysqli_sql_exception"
+    },
+    {
+      "type": "error-based",
+      "param": "id",
+      "payload": "')",
+      "status": 200,
+      "evidence": "mysqli_sql_exception"
+    },
+    {
+      "type": "error-based",
+      "param": "id",
+      "payload": "'--",
+      "status": 200,
+      "evidence": "mysqli_sql_exception"
+    }
+  ]
+}
